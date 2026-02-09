@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List</title>
+    <!-- Link to external CSS file -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><i class="fas fa-tasks"></i> To-Do List</h1>
+            <p class="subtitle">Organize your tasks and boost your productivity</p>
+        </header>
+        
+        <div class="main-content">
+            <div class="input-section">
+                <input type="text" id="task-input" placeholder="What needs to be done?">
+                <button id="add-btn">
+                    <i class="fas fa-plus"></i> Add Task
+                </button>
+            </div>
+            
+            <div class="filter-section">
+                <button class="filter-btn active" data-filter="all">All Tasks</button>
+                <button class="filter-btn" data-filter="active">Active</button>
+                <button class="filter-btn" data-filter="completed">Completed</button>
+            </div>
+            
+            <div class="stats">
+                <div>
+                    <span id="total-tasks">0</span>
+                    <span>Total Tasks</span>
+                </div>
+                <div>
+                    <span id="active-tasks">0</span>
+                    <span>Active</span>
+                </div>
+                <div>
+                    <span id="completed-tasks">0</span>
+                    <span>Completed</span>
+                </div>
+            </div>
+            
+            <ul class="task-list" id="task-list">
+                <div class="empty-state" id="empty-state">
+                    <i class="fas fa-clipboard-list"></i>
+                    <h3>No tasks yet</h3>
+                    <p>Add a task above to get started!</p>
+                </div>
+            </ul>
+        </div>
+        
+        <footer>
+            <p>Double-click on a task to edit it | Click on the checkbox to mark as complete</p>
+            <p>Made with HTML, CSS, and JavaScript</p>
+        </footer>
+    </div>
+
+    <!-- Link to external JavaScript file -->
+    <!-- Place it at the end of body so DOM is loaded before script runs -->
+    <script src="script.js"></script>
+</body>
+</html>
